@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>SmartHomeVision Login</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0e1a2b;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background: #1b314d;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px #00000055;
+    width: 360px;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.login-container h2 {
+    color: #ffd700;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    box-sizing: border-box;
+    background: #284d75;
+    color: white;
+}
+
+.login-container input::placeholder {
+    color: #d4e0ff;
+}
+
+.login-container button {
+    background: #28a745;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 15px;
+    transition: all 0.2s ease;
+}
+
+.login-container button:hover {
+    background: #218838;
+    transform: scale(1.03);
+}
+
+.login-container .error {
+    color: #ff4444;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.login-container .footer {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #d4e0ff;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+
+<div class="login-container">
+    <h2>SmartHomeVision Login</h2>
+    {% if error %}
+        <div class="error">{{ error }}</div>
+    {% endif %}
+    <form method="POST" action="/login">
+        <input type="text" name="username" placeholder="Benutzername" required>
+        <input type="password" name="password" placeholder="Passwort" required>
+        <button type="submit">Login</button>
+    </form>
+    <div class="footer">Ob du wirklich richtig stehst, siehst du wenn das Licht angeht</div>
+</div>
+
+</body>
+</html>

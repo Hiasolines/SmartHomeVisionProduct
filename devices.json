@@ -1,0 +1,24 @@
+{
+    "devices": [
+        "Shelly1",
+        "Shelly2"
+    ],
+    "ip_devices": {
+        "Shelly1": {
+            "ip": "172.17.1.112"
+        },
+        "Shelly2": {
+            "ip": "10.100.91.202"
+        }
+    },
+    "device_gestures": {
+        "Shelly1": {
+            "on": "L",
+            "off": "S"
+        },
+        "Shelly2": {
+            "on": "F",
+            "off": "C"
+        }
+    }
+}

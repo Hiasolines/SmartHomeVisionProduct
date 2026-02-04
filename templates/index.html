@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>SmartHomeVision</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0e1a2b;
+  color: white;
+  transition: background 0.3s, color 0.3s;
+}
+body.light-mode { background: #f0f0f0; color: #111; }
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #152b45;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 10px #00000055;
+}
+.nav-item {
+  margin: 0 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #d4e0ff;
+  transition: all 0.2s ease;
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+}
+.nav-item:hover, .nav-item.active {
+  background: #1f3d63;
+  color: #fff;
+}
+#settings-btn {
+  cursor: pointer;
+  font-size: 1.5rem;
+  position: relative;
+}
+#settings-menu {
+  display: none;
+  position: absolute;
+  top: 50px;
+  right: 15px;
+  background: #1b314d;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 2px 10px #00000055;
+  z-index: 100;
+}
+#settings-menu button, #settings-menu a {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #284d75;
+  color: white;
+  cursor: pointer;
+  text-align: left;
+  text-decoration: none;
+}
+#settings-menu button:hover, #settings-menu a:hover {
+  background: #3b6ca3;
+}
+
+/* Pages */
+.page { display: none; padding: 30px; max-width: 900px; margin: 0 auto; }
+.page.active { display: block; }
+
+/* Panels & Buttons */
+.panel {
+  background: #1b314d;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 10px #00000033;
+  position: relative;
+}
+button {
+  background: #284d75;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 5px;
+  transition: 0.2s;
+}
+button:hover { background: #3b6ca3; transform: scale(1.05); }
+button.active { background: #ffd700; color: #1e3c72; }
+
+.remove-btn {
+  background: #ff4444;
+  color: #fff;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  cursor: pointer;
+  border: none;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.remove-btn:hover { background: #ff0000; }
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 500;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: #1b314d;
+  padding: 20px;
+  border-radius: 15px;
+  width: 400px;
+}
+.modal-content input {
+  width: 100%;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <button class="nav-item active" data-page="dashboard">Dashboard</button>
+  <button class="nav-item" data-page="devices">Geräte & Gesten</button>
+  <button class="nav-item" data-page="camera">Kamera</button>
+  <button class="nav-item" data-page="hue-lights-page">Hue Lampen</button>
+  <button class="nav-item" data-page="ki">SmartHomeVision KI</button>
+  <div style="flex: 1;"></div>
+  <div id="settings-btn">⚙️</div>
+  <div id="settings-menu">
+    <button id="toggle-theme">Darkmode🌙 / Lightmode☀️</button>
+    <a href="/logout">🚪 Logout</a>
+  </div>
+</div>
+
+<!-- Dashboard -->
+<div id="dashboard" class="page active">
+  <div class="panel">
+    <h2>Dashboard</h2>
+    <a id="openhab-link" href="#" target="_blank" style="color:#ffd700;font-weight:bold;text-decoration:none;">OpenHAB öffnen</a>
+    <p>Übersicht über dein SmartHome System.</p>
+  </div>
+</div>
+
+<!-- Devices -->
+<div id="devices" class="page">
+  <div class="panel">
+    <h2>Geräte verwalten</h2>
+    <button id="add-device">Gerät hinzufügen</button>
+  </div>
+  <div id="device-container" class="panel"></div>
+</div>
+
+<!-- Hue -->
+<div id="hue-lights-page" class="page">
+  <div class="panel">
+    <h2>Daten der Hue-Lampen</h2>
+    <div id="hue-data"></div>
+    <h3>Trigger für Helligkeitsänderung</h3>
+    <p id="hue-trigger">Aktueller Trigger: <strong>Sch</strong></p>
+  </div>
+</div>
+
+<!-- KI -->
+<div id="ki" class="page">
+  <div class="panel">
+    <h2>SmartHomeVision KI</h2>
+    <button id="start-ki-btn">Starten</button>
+    <button id="stop-ki-btn">Stoppen</button>
+    <p id="ki-status">Status: {{ 'Läuft' if ki_running else 'Gestoppt' }}</p>
+    <hr>
+    <h3>Letzte erkannte Geste:</h3>
+    <p id="last-gesture" style="font-size: 1.5rem; font-weight: bold; color: #ffd700; padding: 20px; background: #0e1a2b; border-radius: 10px; text-align: center;">None</p>
+  </div>
+</div>
+
+<div id="camera" class="page">
+  <div class="panel">
+    <h2>Live Kamera-Stream</h2>
+    <div style="background: #000; border-radius: 10px; overflow: hidden; display: flex; justify-content: center;">
+      <img src="http://admin:admin@172.17.1.111/video/mjpg.cgi" 
+           alt="Kamera Stream" 
+           style="width: 100%; max-width: 640px; height: auto;">
+    </div>
+    <p style="margin-top: 10px; font-size: 0.9rem; color: #ccc;">
+      Status: Verbunden mit 172.17.1.111
+    </p>
+  </div>
+</div>
+
+<!-- Modal (nur Name + IP) -->
+<div id="device-modal" class="modal">
+  <div class="modal-content">
+    <h3 id="modal-title">Gerät hinzufügen</h3>
+    <input id="modal-device-name" placeholder="Name">
+    <input id="modal-device-ip" placeholder="IP">
+    <div style="text-align:right;margin-top:10px;">
+      <button id="save-device">Speichern</button>
+      <button id="close-modal">Abbrechen</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// --- CONFIG ---
+const OPENHAB_URL = "http://10.100.91.43:8080";
+
+// --- State ---
+let devices = {{ devices | tojson }};
+let ipDevices = {{ ip_devices | tojson }};
+let deviceGestures = {{ device_gestures | tojson }};
+let editDeviceName = null;
+
+// --- URLs ---
+document.getElementById("openhab-link").href = OPENHAB_URL;
+
+// --- Tabs ---
+const tabButtons = document.querySelectorAll(".nav-item");
+tabButtons.forEach(btn => {
+  btn.addEventListener("click", function() {
+    const pageId = this.getAttribute("data-page");
+    tabButtons.forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+    this.classList.add("active");
+    document.getElementById(pageId).classList.add("active");
+  });
+});
+
+// --- Theme ---
+if(localStorage.getItem("theme") === "light") document.body.classList.add("light-mode");
+document.getElementById("toggle-theme").onclick = function() {
+  document.body.classList.toggle("light-mode");
+  localStorage.setItem("theme", document.body.classList.contains("light-mode") ? "light" : "dark");
+};
+
+// --- Settings Menu ---
+document.getElementById("settings-btn").onclick = function() {
+  const menu = document.getElementById("settings-menu");
+  menu.style.display = menu.style.display === "block" ? "none" : "block";
+};
+
+// --- Modal Functions ---
+function openDeviceModal(name=null) {
+  editDeviceName = name;
+  const modal = document.getElementById("device-modal");
+  modal.style.display = "flex";
+  document.getElementById("modal-title").innerText = name ? "Gerät bearbeiten" : "Gerät hinzufügen";
+  const d = name ? ipDevices[name] : {};
+  document.getElementById("modal-device-name").value = name || "";
+  document.getElementById("modal-device-ip").value = d?.ip || "";
+}
+function closeDeviceModal() { document.getElementById("device-modal").style.display = "none"; }
+document.getElementById("add-device").onclick = () => openDeviceModal();
+document.getElementById("close-modal").onclick = closeDeviceModal;
+
+// --- Device UI & Gesten (unverändert) ---
+const gestures = [...Array(26)].map((_,i)=>String.fromCharCode(65+i)).concat("Sch");
+const actions = ["on", "off"];
+
+function createDeviceUI(name) {
+  const container = document.getElementById("device-container");
+  const d = ipDevices[name];
+  const deviceGest = deviceGestures[name] || {};
+  const div = document.createElement("div");
+  div.className = "device panel";
+  div.id = "device-" + name.replace(/[^a-zA-Z0-9_-]/g,'_');
+
+  let gestureHTML = '';
+  actions.forEach(action => {
+    const currentGesture = deviceGest[action] || '';
+    gestureHTML += `
+      <div style="margin: 10px 0; padding: 10px; background: #0e1a2b; border-radius: 8px;">
+        <strong>${action.toUpperCase()}:</strong>
+        <div>
+          ${gestures.map(g => `<button data-gesture="${g}" data-device="${name}" data-action="${action}" class="gesture-btn">${g}</button>`).join('')}
+          <span id="status-${name.replace(/[^a-zA-Z0-9_-]/g,'_')}-${action}" style="margin-left: 10px; font-weight: bold; color: #ffd700;">${currentGesture || '-'}</span>
+        </div>
+      </div>`;
+  });
+
+  div.innerHTML = `
+    <button class="remove-btn" data-device="${name}">&times;</button>
+    <h2>${name}</h2>
+    <p>IP: ${d.ip}</p>
+    ${gestureHTML}
+    <button data-edit="${name}" style="margin-top: 10px;">Bearbeiten</button>`;
+
+  container.appendChild(div);
+}
+
+// Highlight Gestures
+function highlightGesture(name, action) {
+  const div = document.getElementById("device-" + name.replace(/[^a-zA-Z0-9_-]/g,'_'));
+  if(!div) return;
+  const deviceGest = deviceGestures[name] || {};
+  const currentGesture = deviceGest[action] || '';
+  div.querySelectorAll(`button[data-action="${action}"]`).forEach(b => {
+    b.classList.toggle("active", b.dataset.gesture === currentGesture);
+  });
+}
+
+// Device Actions
+document.getElementById("device-container").onclick = function(e) {
+  const target = e.target;
+  const device = target.dataset.device;
+  if(target.classList.contains("remove-btn")) { removeDevice(device); return; }
+  if(target.dataset.edit) { openDeviceModal(target.dataset.edit); return; }
+  if(target.classList.contains("gesture-btn")) { assignGesture(target.dataset.device, target.dataset.gesture, target.dataset.action); }
+};
+
+function assignGesture(device, gesture, action) {
+  fetch("/assign_gesture", {
+    method:"POST",
+    headers:{"Content-Type":"application/x-www-form-urlencoded"},
+    body: `device=${encodeURIComponent(device)}&gesture=${encodeURIComponent(gesture)}&action=${encodeURIComponent(action)}`
+  })
+  .then(r=>r.json())
+  .then(data=>{
+    if(!deviceGestures[device]) deviceGestures[device] = {};
+    deviceGestures[device][action] = gesture;
+    document.getElementById("status-" + device.replace(/[^a-zA-Z0-9_-]/g,'_') + "-" + action).innerText = gesture;
+    highlightGesture(device, action);
+  });
+}
+
+// Save / Remove Devices
+document.getElementById("save-device").onclick = function() {
+  const name=document.getElementById("modal-device-name").value.trim();
+  const ip=document.getElementById("modal-device-ip").value.trim();
+  if(!name || !ip){alert("Name und IP erforderlich"); return;}
+  const payload={name,old_name:editDeviceName,ip};
+  const url=editDeviceName?"/update_ip_device":"/add_ip_device";
+  fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)})
+  .then(r=>r.json())
+  .then(data=>{
+    devices=data.devices;
+    ipDevices=data.ip_devices;
+    if(editDeviceName){
+      const oldDiv=document.getElementById("device-"+editDeviceName.replace(/[^a-zA-Z0-9_-]/g,'_'));
+      if(oldDiv) oldDiv.remove();
+    }
+    createDeviceUI(name);
+    actions.forEach(a => highlightGesture(name, a));
+    closeDeviceModal();
+    editDeviceName=null;
+  });
+};
+
+function removeDevice(device){
+  fetch("/remove_device",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:`device=${encodeURIComponent(device)}`})
+  .then(r=>r.json())
+  .then(data=>{
+    devices=data.devices;
+    ipDevices=data.ip_devices;
+    const div=document.getElementById("device-"+device.replace(/[^a-zA-Z0-9_-]/g,'_'));
+    if(div) div.remove();
+  });
+}
+
+
+async function updateHueDataPanel() {
+  try {
+    const response = await fetch("/hue_data");
+    const data = await response.json();
+
+    const container = document.getElementById("hue-data");
+    container.innerHTML = "";
+
+    if (data.error) {
+      container.innerText = data.error;
+      return;
+    }
+
+    data.forEach(light => {
+      const briPercent = Math.round((light.bri / 254) * 100);
+
+      // Container für die Lampe
+      const div = document.createElement("div");
+      div.style.padding = "10px";
+      div.style.borderRadius = "8px";
+      div.style.marginBottom = "10px";
+      div.style.background = "#1b314d";
+      div.style.color = "#fff";
+
+      // Farb-Vorschau basierend auf Hue + Brightness
+      function hsbToRgb(h, s = 254, v = 254) {
+        h = (h / 65535) * 360;
+        s = s / 254;
+        v = v / 254;
+        let c = v * s;
+        let x = c * (1 - Math.abs((h / 60) % 2 - 1));
+        let m = v - c;
+        let r1, g1, b1;
+        if (h >= 0 && h < 60) [r1, g1, b1] = [c, x, 0];
+        else if (h >= 60 && h < 120) [r1, g1, b1] = [x, c, 0];
+        else if (h >= 120 && h < 180) [r1, g1, b1] = [0, c, x];
+        else if (h >= 180 && h < 240) [r1, g1, b1] = [0, x, c];
+        else if (h >= 240 && h < 300) [r1, g1, b1] = [x, 0, c];
+        else [r1, g1, b1] = [c, 0, x];
+        return { r: Math.round((r1 + m) * 255), g: Math.round((g1 + m) * 255), b: Math.round((b1 + m) * 255) };
+      }
+
+      const rgb = hsbToRgb(light.hue, 254, light.bri);
+
+      // Lampe mit Farb-Vorschau
+      div.innerHTML = `<strong>${light.name}</strong><br>
+        Status: ${light.on ? "An" : "Aus"}<br>
+        Helligkeit: ${briPercent}%<br>
+        <div style="margin-top:10px; width:100%; height:30px; border-radius:5px; background:rgb(${rgb.r},${rgb.g},${rgb.b});"></div>`;
+
+      container.appendChild(div);
+    });
+
+    // Trigger anzeigen
+    document.getElementById("hue-trigger").innerHTML =
+      'Aktueller Trigger: <strong>Sch</strong>';
+
+  } catch (err) {
+    console.error("Fehler beim Abrufen der Hue-Daten:", err);
+    document.getElementById("hue-data").innerText = "Fehler beim Abrufen der Daten";
+  }
+}
+updateHueDataPanel();
+setInterval(updateHueDataPanel, 1000);
+
+
+// KI
+function updateKiStatus(d){document.getElementById("ki-status").innerText="Status: "+(d.status.includes("gestartet")?"Läuft":"Gestoppt");}
+document.getElementById("start-ki-btn").onclick=()=>fetch("/start_ki",{method:"POST"}).then(r=>r.json()).then(updateKiStatus);
+document.getElementById("stop-ki-btn").onclick=()=>fetch("/stop_ki",{method:"POST"}).then(r=>r.json()).then(updateKiStatus);
+
+// Poll last gesture
+setInterval(() => {
+  fetch("/get_last_gesture")
+    .then(r => r.json())
+    .then(data => {
+      document.getElementById("last-gesture").innerText = data.gesture;
+    })
+    .catch(e => console.log("Error fetching gesture:", e));
+}, 500);
+
+
+// Initial Rendering
+devices.forEach(name => {
+  createDeviceUI(name);
+  actions.forEach(action => {
+    highlightGesture(name, action);
+  });
+});
+
+</script>
+</body>
+</html>

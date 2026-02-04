@@ -1,0 +1,437 @@
+[Wed 17 Dec 11:58:29 CET 2025] Flask started with PID 3522
+[Wed 17 Dec 11:58:31 CET 2025] AI started with PID 3525
+[Wed 17 Dec 11:58:31 CET 2025] Launch script completed
+[Wed  7 Jan 07:59:53 CET 2026] Flask started with PID 3624
+[Wed  7 Jan 07:59:55 CET 2026] AI started with PID 3627
+[Wed  7 Jan 07:59:55 CET 2026] Launch script completed
+[Wed  7 Jan 08:48:42 CET 2026] Flask started with PID 6524
+[Wed  7 Jan 08:48:44 CET 2026] AI started with PID 6529
+[Wed  7 Jan 08:48:44 CET 2026] Launch script completed
+[Wed  7 Jan 08:50:49 CET 2026] Flask started with PID 7041
+[Wed  7 Jan 08:50:51 CET 2026] AI started with PID 7059
+[Wed  7 Jan 08:50:51 CET 2026] Launch script completed
+[Wed  7 Jan 08:58:19 CET 2026] Flask started with PID 2896
+[Wed  7 Jan 08:58:21 CET 2026] AI started with PID 2899
+[Wed  7 Jan 08:58:21 CET 2026] Launch script completed
+[Wed  7 Jan 09:10:50 CET 2026] Flask started with PID 2455
+[Wed  7 Jan 09:10:52 CET 2026] AI started with PID 2460
+[Wed  7 Jan 09:10:52 CET 2026] Launch script completed
+[Wed  7 Jan 09:22:47 CET 2026] Flask started with PID 2467
+[Wed  7 Jan 09:22:49 CET 2026] AI started with PID 2483
+[Wed  7 Jan 09:22:49 CET 2026] Launch script completed
+[Wed  7 Jan 10:55:11 CET 2026] Flask started with PID 4029
+[Wed  7 Jan 10:55:13 CET 2026] AI started with PID 4040
+[Wed  7 Jan 10:55:13 CET 2026] Launch script completed
+[Wed  7 Jan 10:55:35 CET 2026] Flask started with PID 4112
+[Wed  7 Jan 10:55:37 CET 2026] AI started with PID 4119
+[Wed  7 Jan 10:55:37 CET 2026] Launch script completed
+[Wed  7 Jan 10:55:38 CET 2026] Flask started with PID 4122
+[Wed  7 Jan 10:55:40 CET 2026] AI started with PID 4125
+[Wed  7 Jan 10:55:40 CET 2026] Launch script completed
+[Wed  7 Jan 10:55:59 CET 2026] Flask started with PID 4198
+[Wed  7 Jan 10:56:01 CET 2026] AI started with PID 4202
+[Wed  7 Jan 10:56:01 CET 2026] Launch script completed
+[Wed  7 Jan 10:56:24 CET 2026] Flask started with PID 4223
+[Wed  7 Jan 10:56:26 CET 2026] AI started with PID 4227
+[Wed  7 Jan 10:56:26 CET 2026] Launch script completed
+[Wed  7 Jan 10:56:48 CET 2026] Flask started with PID 4284
+[Wed  7 Jan 10:56:50 CET 2026] AI started with PID 4288
+[Wed  7 Jan 10:56:50 CET 2026] Launch script completed
+[Wed  7 Jan 10:57:12 CET 2026] Flask started with PID 4321
+[Wed  7 Jan 10:57:14 CET 2026] AI started with PID 4329
+[Wed  7 Jan 10:57:14 CET 2026] Launch script completed
+[Wed  7 Jan 10:57:37 CET 2026] Flask started with PID 4553
+[Wed  7 Jan 10:57:39 CET 2026] AI started with PID 4574
+[Wed  7 Jan 10:57:39 CET 2026] Launch script completed
+[Wed  7 Jan 10:58:01 CET 2026] Flask started with PID 4733
+[Wed  7 Jan 10:58:03 CET 2026] AI started with PID 4737
+[Wed  7 Jan 10:58:03 CET 2026] Launch script completed
+[Wed  7 Jan 10:58:25 CET 2026] Flask started with PID 4760
+[Wed  7 Jan 10:58:27 CET 2026] AI started with PID 4764
+[Wed  7 Jan 10:58:27 CET 2026] Launch script completed
+[Wed  7 Jan 10:58:49 CET 2026] Flask started with PID 4843
+[Wed  7 Jan 10:58:51 CET 2026] AI started with PID 4875
+[Wed  7 Jan 10:58:51 CET 2026] Launch script completed
+[Wed  7 Jan 10:59:14 CET 2026] Flask started with PID 5185
+[Wed  7 Jan 10:59:16 CET 2026] AI started with PID 5207
+[Wed  7 Jan 10:59:16 CET 2026] Launch script completed
+[Wed  7 Jan 10:59:38 CET 2026] Flask started with PID 5463
+[Wed  7 Jan 10:59:40 CET 2026] AI started with PID 5468
+[Wed  7 Jan 10:59:40 CET 2026] Launch script completed
+[Wed  7 Jan 11:00:05 CET 2026] Flask started with PID 5698
+[Wed  7 Jan 11:00:36 CET 2026] Flask started with PID 835
+[Wed  7 Jan 11:00:38 CET 2026] AI started with PID 846
+[Wed  7 Jan 11:00:38 CET 2026] Launch script completed
+[Wed  7 Jan 11:02:47 CET 2026] Flask started with PID 1230
+[Wed  7 Jan 11:02:49 CET 2026] AI started with PID 1240
+[Wed  7 Jan 11:02:49 CET 2026] Launch script completed
+[Wed  7 Jan 11:03:12 CET 2026] Flask started with PID 1431
+[Wed  7 Jan 11:03:14 CET 2026] AI started with PID 1434
+[Wed  7 Jan 11:03:14 CET 2026] Launch script completed
+[Wed  7 Jan 11:03:36 CET 2026] Flask started with PID 1867
+[Wed  7 Jan 11:03:38 CET 2026] AI started with PID 1878
+[Wed  7 Jan 11:03:38 CET 2026] Launch script completed
+[Wed  7 Jan 11:04:00 CET 2026] Flask started with PID 2066
+[Wed  7 Jan 11:04:02 CET 2026] AI started with PID 2077
+[Wed  7 Jan 11:04:02 CET 2026] Launch script completed
+[Wed  7 Jan 11:04:24 CET 2026] Flask started with PID 2362
+[Wed  7 Jan 11:04:26 CET 2026] AI started with PID 2417
+[Wed  7 Jan 11:04:26 CET 2026] Launch script completed
+[Wed  7 Jan 11:04:48 CET 2026] Flask started with PID 2572
+[Wed  7 Jan 11:04:50 CET 2026] AI started with PID 2580
+[Wed  7 Jan 11:04:51 CET 2026] Launch script completed
+[Wed  7 Jan 11:05:13 CET 2026] Flask started with PID 2598
+[Wed  7 Jan 11:05:15 CET 2026] AI started with PID 2601
+[Wed  7 Jan 11:05:15 CET 2026] Launch script completed
+[Wed  7 Jan 11:05:37 CET 2026] Flask started with PID 2635
+[Wed  7 Jan 11:05:39 CET 2026] AI started with PID 2655
+[Wed  7 Jan 11:05:39 CET 2026] Launch script completed
+[Wed  7 Jan 11:06:01 CET 2026] Flask started with PID 2729
+[Wed  7 Jan 11:06:03 CET 2026] AI started with PID 2734
+[Wed  7 Jan 11:06:03 CET 2026] Launch script completed
+[Wed  7 Jan 11:06:26 CET 2026] Flask started with PID 2766
+[Wed  7 Jan 11:06:28 CET 2026] AI started with PID 2781
+[Wed  7 Jan 11:06:28 CET 2026] Launch script completed
+[Wed  7 Jan 11:06:50 CET 2026] Flask started with PID 2804
+[Wed  7 Jan 11:06:52 CET 2026] AI started with PID 2809
+[Wed  7 Jan 11:06:52 CET 2026] Launch script completed
+[Wed  7 Jan 11:07:14 CET 2026] Flask started with PID 2827
+[Wed  7 Jan 11:07:16 CET 2026] AI started with PID 2833
+[Wed  7 Jan 11:07:16 CET 2026] Launch script completed
+[Wed  7 Jan 11:07:38 CET 2026] Flask started with PID 2855
+[Wed  7 Jan 11:07:40 CET 2026] AI started with PID 2858
+[Wed  7 Jan 11:07:40 CET 2026] Launch script completed
+[Wed  7 Jan 11:08:02 CET 2026] Flask started with PID 2896
+[Wed  7 Jan 11:08:05 CET 2026] AI started with PID 2901
+[Wed  7 Jan 11:08:05 CET 2026] Launch script completed
+[Wed  7 Jan 11:08:27 CET 2026] Flask started with PID 2924
+[Wed  7 Jan 11:08:29 CET 2026] AI started with PID 2927
+[Wed  7 Jan 11:08:29 CET 2026] Launch script completed
+[Wed  7 Jan 11:08:51 CET 2026] Flask started with PID 2987
+[Wed  7 Jan 11:08:53 CET 2026] AI started with PID 3004
+[Wed  7 Jan 11:08:53 CET 2026] Launch script completed
+[Wed  7 Jan 11:09:15 CET 2026] Flask started with PID 3069
+[Wed  7 Jan 11:09:17 CET 2026] AI started with PID 3074
+[Wed  7 Jan 11:09:17 CET 2026] Launch script completed
+[Wed  7 Jan 11:09:40 CET 2026] Flask started with PID 3144
+[Wed  7 Jan 11:09:42 CET 2026] AI started with PID 3150
+[Wed  7 Jan 11:09:42 CET 2026] Launch script completed
+[Wed  7 Jan 11:10:04 CET 2026] Flask started with PID 3236
+[Wed  7 Jan 11:10:06 CET 2026] AI started with PID 3255
+[Wed  7 Jan 11:10:06 CET 2026] Launch script completed
+[Wed  7 Jan 11:10:28 CET 2026] Flask started with PID 3319
+[Wed  7 Jan 11:10:30 CET 2026] AI started with PID 3325
+[Wed  7 Jan 11:10:30 CET 2026] Launch script completed
+[Wed  7 Jan 11:10:52 CET 2026] Flask started with PID 3346
+[Wed  7 Jan 11:10:54 CET 2026] AI started with PID 3349
+[Wed  7 Jan 11:10:54 CET 2026] Launch script completed
+[Wed  7 Jan 11:11:17 CET 2026] Flask started with PID 3386
+[Wed  7 Jan 11:11:19 CET 2026] AI started with PID 3403
+[Wed  7 Jan 11:11:19 CET 2026] Launch script completed
+[Wed  7 Jan 11:11:41 CET 2026] Flask started with PID 3448
+[Wed  7 Jan 11:11:43 CET 2026] AI started with PID 3451
+[Wed  7 Jan 11:11:43 CET 2026] Launch script completed
+[Wed  7 Jan 11:12:05 CET 2026] Flask started with PID 3525
+[Wed  7 Jan 11:12:07 CET 2026] AI started with PID 3535
+[Wed  7 Jan 11:12:07 CET 2026] Launch script completed
+[Wed  7 Jan 11:12:29 CET 2026] Flask started with PID 3551
+[Wed  7 Jan 11:12:31 CET 2026] AI started with PID 3556
+[Wed  7 Jan 11:12:31 CET 2026] Launch script completed
+[Wed  7 Jan 11:12:54 CET 2026] Flask started with PID 3654
+[Wed  7 Jan 11:12:56 CET 2026] AI started with PID 3658
+[Wed  7 Jan 11:12:56 CET 2026] Launch script completed
+[Wed  7 Jan 11:13:18 CET 2026] Flask started with PID 3679
+[Wed  7 Jan 11:13:20 CET 2026] AI started with PID 3684
+[Wed  7 Jan 11:13:20 CET 2026] Launch script completed
+[Wed  7 Jan 11:13:42 CET 2026] Flask started with PID 3703
+[Wed  7 Jan 11:13:44 CET 2026] AI started with PID 3706
+[Wed  7 Jan 11:13:44 CET 2026] Launch script completed
+[Wed  7 Jan 11:14:06 CET 2026] Flask started with PID 3758
+[Wed  7 Jan 11:14:25 CET 2026] Flask started with PID 3926
+[Wed  7 Jan 11:14:27 CET 2026] AI started with PID 3934
+[Wed  7 Jan 11:14:27 CET 2026] Launch script completed
+[Wed  7 Jan 11:20:38 CET 2026] Flask started with PID 841
+[Wed  7 Jan 11:20:40 CET 2026] AI started with PID 852
+[Wed  7 Jan 11:20:40 CET 2026] Launch script completed
+[Wed  7 Jan 11:25:29 CET 2026] Flask started with PID 2685
+[Wed  7 Jan 11:25:31 CET 2026] AI started with PID 2688
+[Wed  7 Jan 11:25:31 CET 2026] Launch script completed
+[Wed  7 Jan 11:31:19 CET 2026] Flask started with PID 4872
+[Wed  7 Jan 11:31:21 CET 2026] AI started with PID 4888
+[Wed  7 Jan 11:31:21 CET 2026] Launch script completed
+[Wed  7 Jan 11:34:27 CET 2026] Flask started with PID 6324
+[Wed  7 Jan 11:34:29 CET 2026] AI started with PID 6346
+[Wed  7 Jan 11:34:29 CET 2026] Launch script completed
+[Wed  7 Jan 11:36:33 CET 2026] Flask started with PID 6924
+[Wed  7 Jan 11:36:35 CET 2026] AI started with PID 6933
+[Wed  7 Jan 11:36:35 CET 2026] Launch script completed
+[Wed  7 Jan 11:40:00 CET 2026] Flask started with PID 8319
+[Wed  7 Jan 11:40:02 CET 2026] AI started with PID 8349
+[Wed  7 Jan 11:40:02 CET 2026] Launch script completed
+[Wed  7 Jan 11:44:03 CET 2026] Flask started with PID 831
+[Wed  7 Jan 11:44:05 CET 2026] AI started with PID 844
+[Wed  7 Jan 11:44:05 CET 2026] Launch script completed
+[Wed  7 Jan 11:53:09 CET 2026] Flask started with PID 2675
+[Wed  7 Jan 11:53:11 CET 2026] AI started with PID 2680
+[Wed  7 Jan 11:53:11 CET 2026] Launch script completed
+[Wed  7 Jan 11:59:41 CET 2026] Flask started with PID 5115
+[Wed  7 Jan 11:59:49 CET 2026] AI started with PID 5121
+[Wed  7 Jan 11:59:51 CET 2026] Launch script completed
+[Wed  7 Jan 12:02:07 CET 2026] Flask started with PID 835
+[Wed  7 Jan 12:02:09 CET 2026] AI started with PID 848
+[Wed  7 Jan 12:02:09 CET 2026] Launch script completed
+[Wed  7 Jan 12:07:36 CET 2026] Flask started with PID 2538
+[Wed  7 Jan 12:07:38 CET 2026] AI started with PID 2543
+[Wed  7 Jan 12:07:38 CET 2026] Launch script completed
+[Wed  7 Jan 12:09:07 CET 2026] Flask started with PID 2760
+[Wed  7 Jan 12:09:09 CET 2026] AI started with PID 2769
+[Wed  7 Jan 12:09:09 CET 2026] Launch script completed
+[Wed  7 Jan 12:18:14 CET 2026] Flask started with PID 5447
+[Wed  7 Jan 12:18:16 CET 2026] AI started with PID 5469
+[Wed  7 Jan 12:18:16 CET 2026] Launch script completed
+[Wed  7 Jan 12:21:13 CET 2026] Flask started with PID 6069
+[Wed  7 Jan 12:21:15 CET 2026] AI started with PID 6081
+[Wed  7 Jan 12:21:15 CET 2026] Launch script completed
+[Wed  7 Jan 12:26:31 CET 2026] Flask started with PID 840
+[Wed  7 Jan 12:26:33 CET 2026] AI started with PID 852
+[Wed  7 Jan 12:26:33 CET 2026] Launch script completed
+[Wed  7 Jan 12:30:11 CET 2026] Flask started with PID 2477
+[Wed  7 Jan 12:30:13 CET 2026] AI started with PID 2480
+[Wed  7 Jan 12:30:13 CET 2026] Launch script completed
+[Wed  7 Jan 13:02:46 CET 2026] Flask started with PID 822
+[Wed  7 Jan 13:02:48 CET 2026] AI started with PID 859
+[Wed  7 Jan 13:02:48 CET 2026] Launch script completed
+[Wed 14 Jan 08:00:26 CET 2026] Flask started with PID 2606
+[Wed 14 Jan 08:00:28 CET 2026] AI started with PID 2610
+[Wed 14 Jan 08:00:28 CET 2026] Launch script completed
+[Wed 14 Jan 08:32:11 CET 2026] Flask started with PID 15246
+[Wed 14 Jan 08:32:13 CET 2026] AI started with PID 15263
+[Wed 14 Jan 08:32:13 CET 2026] Launch script completed
+[Wed 14 Jan 08:32:21 CET 2026] Flask started with PID 15438
+[Wed 14 Jan 08:32:23 CET 2026] AI started with PID 15500
+[Wed 14 Jan 08:32:23 CET 2026] Launch script completed
+[Wed 14 Jan 08:36:41 CET 2026] Flask started with PID 20417
+[Wed 14 Jan 08:36:43 CET 2026] AI started with PID 20429
+[Wed 14 Jan 08:36:43 CET 2026] Launch script completed
+[Wed 14 Jan 08:39:40 CET 2026] Flask started with PID 22500
+[Wed 14 Jan 08:39:42 CET 2026] AI started with PID 22511
+[Wed 14 Jan 08:39:42 CET 2026] Launch script completed
+[Wed 14 Jan 08:43:07 CET 2026] Flask started with PID 27800
+[Wed 14 Jan 08:43:09 CET 2026] AI started with PID 27809
+[Wed 14 Jan 08:43:09 CET 2026] Launch script completed
+[Wed 14 Jan 08:45:06 CET 2026] Flask started with PID 640
+[Wed 14 Jan 08:45:08 CET 2026] AI started with PID 644
+[Wed 14 Jan 08:45:08 CET 2026] Launch script completed
+[Wed 14 Jan 08:50:25 CET 2026] Flask started with PID 2297
+[Wed 14 Jan 08:50:27 CET 2026] AI started with PID 2300
+[Wed 14 Jan 08:50:27 CET 2026] Launch script completed
+[Wed 14 Jan 08:55:44 CET 2026] Flask started with PID 3150
+[Wed 14 Jan 08:55:46 CET 2026] AI started with PID 3161
+[Wed 14 Jan 08:55:46 CET 2026] Launch script completed
+[Wed 14 Jan 08:58:34 CET 2026] Flask started with PID 4976
+[Wed 14 Jan 08:58:36 CET 2026] AI started with PID 4987
+[Wed 14 Jan 08:58:36 CET 2026] Launch script completed
+[Wed 14 Jan 09:01:29 CET 2026] Flask started with PID 5758
+[Wed 14 Jan 09:01:31 CET 2026] AI started with PID 5769
+[Wed 14 Jan 09:01:31 CET 2026] Launch script completed
+[Wed 14 Jan 09:07:53 CET 2026] Flask started with PID 6977
+[Wed 14 Jan 09:07:55 CET 2026] AI started with PID 6989
+[Wed 14 Jan 09:07:56 CET 2026] Launch script completed
+[Wed 14 Jan 09:09:22 CET 2026] Flask started with PID 7538
+[Wed 14 Jan 09:09:24 CET 2026] AI started with PID 7547
+[Wed 14 Jan 09:09:24 CET 2026] Launch script completed
+[Wed 14 Jan 09:14:29 CET 2026] Flask started with PID 833
+[Wed 14 Jan 09:14:31 CET 2026] AI started with PID 846
+[Wed 14 Jan 09:14:31 CET 2026] Launch script completed
+[Wed 14 Jan 09:22:26 CET 2026] Flask started with PID 2410
+[Wed 14 Jan 09:22:28 CET 2026] AI started with PID 2413
+[Wed 14 Jan 09:22:28 CET 2026] Launch script completed
+[Wed 14 Jan 09:33:43 CET 2026] Flask started with PID 6352
+[Wed 14 Jan 09:33:45 CET 2026] AI started with PID 6363
+[Wed 14 Jan 09:33:45 CET 2026] Launch script completed
+[Wed 14 Jan 09:36:38 CET 2026] Flask started with PID 7732
+[Wed 14 Jan 09:36:40 CET 2026] AI started with PID 7741
+[Wed 14 Jan 09:36:40 CET 2026] Launch script completed
+[Wed 14 Jan 09:39:12 CET 2026] Flask started with PID 9069
+[Wed 14 Jan 09:39:15 CET 2026] AI started with PID 9078
+[Wed 14 Jan 09:39:15 CET 2026] Launch script completed
+[Wed 14 Jan 09:48:33 CET 2026] Flask started with PID 826
+[Wed 14 Jan 09:48:35 CET 2026] AI started with PID 838
+[Wed 14 Jan 09:48:35 CET 2026] Launch script completed
+[Wed 14 Jan 09:53:26 CET 2026] Flask started with PID 2456
+[Wed 14 Jan 09:53:28 CET 2026] AI started with PID 2472
+[Wed 14 Jan 09:53:28 CET 2026] Launch script completed
+[Wed 14 Jan 10:52:03 CET 2026] Flask started with PID 837
+[Wed 14 Jan 10:52:05 CET 2026] AI started with PID 850
+[Wed 14 Jan 10:52:05 CET 2026] Launch script completed
+[Wed 14 Jan 11:03:23 CET 2026] Flask started with PID 2472
+[Wed 14 Jan 11:03:25 CET 2026] AI started with PID 2484
+[Wed 14 Jan 11:03:25 CET 2026] Launch script completed
+[Wed 14 Jan 12:02:28 CET 2026] Flask started with PID 820
+[Wed 14 Jan 12:02:30 CET 2026] AI started with PID 830
+[Wed 14 Jan 12:02:30 CET 2026] Launch script completed
+[Wed 28 Jan 08:00:29 CET 2026] Flask started with PID 3300
+[Wed 28 Jan 08:00:31 CET 2026] AI started with PID 3315
+[Wed 28 Jan 08:00:31 CET 2026] Launch script completed
+[Wed 28 Jan 08:28:51 CET 2026] Flask started with PID 813
+[Wed 28 Jan 08:28:53 CET 2026] AI started with PID 818
+[Wed 28 Jan 08:28:53 CET 2026] Launch script completed
+[Wed 28 Jan 08:35:41 CET 2026] Flask started with PID 2390
+[Wed 28 Jan 08:35:43 CET 2026] AI started with PID 2397
+[Wed 28 Jan 08:35:43 CET 2026] Launch script completed
+[Wed 28 Jan 08:40:49 CET 2026] Flask started with PID 3117
+[Wed 28 Jan 08:40:51 CET 2026] AI started with PID 3128
+[Wed 28 Jan 08:40:51 CET 2026] Launch script completed
+[Wed 28 Jan 08:48:28 CET 2026] Flask started with PID 5122
+[Wed 28 Jan 08:48:30 CET 2026] AI started with PID 5131
+[Wed 28 Jan 08:48:30 CET 2026] Launch script completed
+[Wed 28 Jan 08:54:42 CET 2026] Flask started with PID 6722
+[Wed 28 Jan 08:54:47 CET 2026] AI started with PID 6737
+[Wed 28 Jan 08:54:49 CET 2026] Launch script completed
+[Wed 28 Jan 08:55:24 CET 2026] Flask started with PID 638
+[Wed 28 Jan 08:55:26 CET 2026] AI started with PID 642
+[Wed 28 Jan 08:55:26 CET 2026] Launch script completed
+[Wed 28 Jan 09:03:38 CET 2026] Flask started with PID 2738
+[Wed 28 Jan 09:03:40 CET 2026] AI started with PID 2741
+[Wed 28 Jan 09:03:40 CET 2026] Launch script completed
+[Wed 28 Jan 09:21:08 CET 2026] Flask started with PID 8086
+[Wed 28 Jan 09:21:10 CET 2026] AI started with PID 8100
+[Wed 28 Jan 09:21:10 CET 2026] Launch script completed
+[Wed 28 Jan 09:21:56 CET 2026] Flask started with PID 828
+[Wed 28 Jan 09:21:58 CET 2026] AI started with PID 840
+[Wed 28 Jan 09:21:58 CET 2026] Launch script completed
+[Wed 28 Jan 11:04:52 CET 2026] Flask started with PID 5878
+[Wed 28 Jan 11:04:54 CET 2026] AI started with PID 5881
+[Wed 28 Jan 11:04:54 CET 2026] Launch script completed
+[Wed 28 Jan 11:12:27 CET 2026] Flask started with PID 8892
+[Wed 28 Jan 11:12:29 CET 2026] AI started with PID 8925
+[Wed 28 Jan 11:12:29 CET 2026] Launch script completed
+[Wed 28 Jan 11:55:04 CET 2026] Flask started with PID 835
+[Wed 28 Jan 11:55:06 CET 2026] AI started with PID 848
+[Wed 28 Jan 11:55:06 CET 2026] Launch script completed
+[Wed  4 Feb 08:17:21 CET 2026] Flask started with PID 596
+[Wed  4 Feb 08:17:23 CET 2026] AI started with PID 599
+[Wed  4 Feb 08:17:23 CET 2026] Launch script completed
+[Wed  4 Feb 08:58:10 CET 2026] Flask started with PID 639
+[Wed  4 Feb 08:58:12 CET 2026] AI started with PID 642
+[Wed  4 Feb 08:58:12 CET 2026] Launch script completed
+[Wed  4 Feb 09:14:25 CET 2026] Flask started with PID 3038
+[Wed  4 Feb 09:14:27 CET 2026] AI started with PID 3043
+[Wed  4 Feb 09:14:27 CET 2026] Launch script completed
+[Wed  4 Feb 09:17:16 CET 2026] Flask started with PID 4930
+[Wed  4 Feb 09:17:18 CET 2026] AI started with PID 4961
+[Wed  4 Feb 09:17:18 CET 2026] Launch script completed
+[Wed  4 Feb 09:20:24 CET 2026] Flask started with PID 9131
+[Wed  4 Feb 09:20:26 CET 2026] AI started with PID 9206
+[Wed  4 Feb 09:20:26 CET 2026] Launch script completed
+[Wed  4 Feb 09:23:32 CET 2026] Flask started with PID 12949
+[Wed  4 Feb 09:23:34 CET 2026] AI started with PID 13035
+[Wed  4 Feb 09:23:34 CET 2026] Launch script completed
+[Wed  4 Feb 09:29:32 CET 2026] Flask started with PID 633
+[Wed  4 Feb 09:29:34 CET 2026] AI started with PID 637
+[Wed  4 Feb 09:29:34 CET 2026] Launch script completed
+[Wed  4 Feb 09:37:59 CET 2026] Flask started with PID 2770
+[Wed  4 Feb 09:38:01 CET 2026] AI started with PID 2777
+[Wed  4 Feb 09:38:01 CET 2026] Launch script completed
+[Wed  4 Feb 09:39:42 CET 2026] Flask started with PID 3079
+[Wed  4 Feb 09:39:44 CET 2026] AI started with PID 3100
+[Wed  4 Feb 09:39:44 CET 2026] Launch script completed
+[Wed  4 Feb 09:41:24 CET 2026] Flask started with PID 3483
+[Wed  4 Feb 09:41:26 CET 2026] AI started with PID 3494
+[Wed  4 Feb 09:41:26 CET 2026] Launch script completed
+[Wed  4 Feb 09:44:20 CET 2026] Flask started with PID 4837
+[Wed  4 Feb 09:44:22 CET 2026] AI started with PID 4846
+[Wed  4 Feb 09:44:22 CET 2026] Launch script completed
+[Wed  4 Feb 09:48:31 CET 2026] Flask started with PID 7158
+[Wed  4 Feb 09:48:33 CET 2026] AI started with PID 7174
+[Wed  4 Feb 09:48:33 CET 2026] Launch script completed
+[Wed  4 Feb 09:49:56 CET 2026] Flask started with PID 7494
+[Wed  4 Feb 09:50:01 CET 2026] AI started with PID 7506
+[Wed  4 Feb 09:50:01 CET 2026] Launch script completed
+[Wed  4 Feb 09:51:17 CET 2026] Flask started with PID 836
+[Wed  4 Feb 09:51:19 CET 2026] AI started with PID 849
+[Wed  4 Feb 09:51:19 CET 2026] Launch script completed
+[Wed  4 Feb 09:58:15 CET 2026] Flask started with PID 2482
+[Wed  4 Feb 09:58:17 CET 2026] AI started with PID 2498
+[Wed  4 Feb 09:58:17 CET 2026] Launch script completed
+[Wed  4 Feb 09:59:11 CET 2026] Flask started with PID 2676
+[Wed  4 Feb 09:59:13 CET 2026] AI started with PID 2687
+[Wed  4 Feb 09:59:13 CET 2026] Launch script completed
+[Wed  4 Feb 10:04:49 CET 2026] Flask started with PID 4868
+[Wed  4 Feb 10:04:51 CET 2026] AI started with PID 4877
+[Wed  4 Feb 10:04:51 CET 2026] Launch script completed
+[Wed  4 Feb 10:07:23 CET 2026] Flask started with PID 6575
+[Wed  4 Feb 10:07:25 CET 2026] AI started with PID 6586
+[Wed  4 Feb 10:07:25 CET 2026] Launch script completed
+[Wed  4 Feb 10:10:43 CET 2026] Flask started with PID 9376
+[Wed  4 Feb 10:10:45 CET 2026] AI started with PID 9388
+[Wed  4 Feb 10:10:45 CET 2026] Launch script completed
+[Wed  4 Feb 10:17:33 CET 2026] Flask started with PID 1030
+[Wed  4 Feb 10:17:35 CET 2026] AI started with PID 1052
+[Wed  4 Feb 10:17:35 CET 2026] Launch script completed
+[Wed  4 Feb 10:40:35 CET 2026] Flask started with PID 2773
+[Wed  4 Feb 10:40:37 CET 2026] AI started with PID 2784
+[Wed  4 Feb 10:40:37 CET 2026] Launch script completed
+[Wed  4 Feb 10:44:26 CET 2026] Flask started with PID 4375
+[Wed  4 Feb 10:44:28 CET 2026] AI started with PID 4384
+[Wed  4 Feb 10:44:28 CET 2026] Launch script completed
+[Wed  4 Feb 10:47:17 CET 2026] Flask started with PID 6355
+[Wed  4 Feb 10:47:19 CET 2026] AI started with PID 6412
+[Wed  4 Feb 10:47:19 CET 2026] Launch script completed
+[Wed  4 Feb 10:47:24 CET 2026] Flask started with PID 6547
+[Wed  4 Feb 10:47:27 CET 2026] AI started with PID 6609
+[Wed  4 Feb 10:47:27 CET 2026] Launch script completed
+                                                                                                                                                                          [Wed  4 Feb 10:48:14 CET 2026] Flask started with PID 601
+[Wed  4 Feb 10:48:16 CET 2026] AI started with PID 607
+[Wed  4 Feb 10:48:16 CET 2026] Launch script completed
+[Wed  4 Feb 11:01:38 CET 2026] Flask started with PID 2730
+[Wed  4 Feb 11:01:40 CET 2026] AI started with PID 2736
+[Wed  4 Feb 11:01:40 CET 2026] Launch script completed
+[Wed  4 Feb 11:04:04 CET 2026] Flask started with PID 3442
+[Wed  4 Feb 11:04:06 CET 2026] AI started with PID 3454
+[Wed  4 Feb 11:04:06 CET 2026] Launch script completed
+[Wed  4 Feb 11:05:51 CET 2026] Flask started with PID 4570
+[Wed  4 Feb 11:05:53 CET 2026] AI started with PID 4592
+[Wed  4 Feb 11:05:53 CET 2026] Launch script completed
+[Wed  4 Feb 11:10:35 CET 2026] Flask started with PID 7714
+[Wed  4 Feb 11:10:37 CET 2026] AI started with PID 7729
+[Wed  4 Feb 11:10:37 CET 2026] Launch script completed
+[Wed  4 Feb 11:15:52 CET 2026] Flask started with PID 10466
+[Wed  4 Feb 11:15:54 CET 2026] AI started with PID 10488
+[Wed  4 Feb 11:15:54 CET 2026] Launch script completed
+[Wed  4 Feb 11:22:04 CET 2026] Flask started with PID 14607
+[Wed  4 Feb 11:22:06 CET 2026] AI started with PID 14619
+[Wed  4 Feb 11:22:06 CET 2026] Launch script completed
+[Wed  4 Feb 11:24:07 CET 2026] Flask started with PID 836
+[Wed  4 Feb 11:24:09 CET 2026] AI started with PID 847
+[Wed  4 Feb 11:24:09 CET 2026] Launch script completed
+[Wed  4 Feb 11:30:22 CET 2026] Flask started with PID 2685
+[Wed  4 Feb 11:30:24 CET 2026] AI started with PID 2702
+[Wed  4 Feb 11:30:24 CET 2026] Launch script completed
+[Wed  4 Feb 11:42:08 CET 2026] Flask started with PID 7074
+[Wed  4 Feb 11:42:10 CET 2026] AI started with PID 7080
+[Wed  4 Feb 11:42:10 CET 2026] Launch script completed
+[Wed  4 Feb 11:42:55 CET 2026] Flask started with PID 7291
+[Wed  4 Feb 11:42:57 CET 2026] AI started with PID 7304
+[Wed  4 Feb 11:42:57 CET 2026] Launch script completed
+[Wed  4 Feb 11:47:34 CET 2026] Flask started with PID 9020
+[Wed  4 Feb 11:47:36 CET 2026] AI started with PID 9026
+[Wed  4 Feb 11:47:36 CET 2026] Launch script completed
+[Wed  4 Feb 11:50:55 CET 2026] Flask started with PID 10118
+[Wed  4 Feb 11:50:57 CET 2026] AI started with PID 10124
+[Wed  4 Feb 11:50:57 CET 2026] Launch script completed
+[Wed  4 Feb 11:57:03 CET 2026] Flask started with PID 841
+[Wed  4 Feb 11:57:06 CET 2026] AI started with PID 853
+[Wed  4 Feb 11:57:06 CET 2026] Launch script completed
+[Wed  4 Feb 12:00:44 CET 2026] Flask started with PID 2321
+[Wed  4 Feb 12:00:46 CET 2026] AI started with PID 2327
+[Wed  4 Feb 12:00:46 CET 2026] Launch script completed
+[Wed  4 Feb 12:19:19 CET 2026] Flask started with PID 7534
+[Wed  4 Feb 12:19:21 CET 2026] AI started with PID 7581
+[Wed  4 Feb 12:19:21 CET 2026] Launch script completed
+[Wed  4 Feb 12:23:07 CET 2026] Flask started with PID 10074
+[Wed  4 Feb 12:23:09 CET 2026] AI started with PID 10122
+[Wed  4 Feb 12:23:09 CET 2026] Launch script completed
+[Wed  4 Feb 12:36:17 CET 2026] Flask started with PID 823
+[Wed  4 Feb 12:36:19 CET 2026] AI started with PID 902
+[Wed  4 Feb 12:36:19 CET 2026] Launch script completed
