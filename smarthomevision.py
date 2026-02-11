@@ -42,56 +42,8 @@ def get_local_ip():
 
 openhab_ip = get_local_ip()
 
-url_app = f"http://localhost:5001/ki_input"  # Flask app endpoint
+url_app = f"http://localhost:5001/ki_input"
 url_cam = "http://admin:admin@172.17.1.111/image/jpeg.cgi" 
-
-
-
-
-# iot waln
-#openhab_ip = "172.17.1.37"
-
-# url_shelly = f"http://{ip}/relay/0?turn={state}"
-
-#url_shelly = f"http://{openhab_ip}:8080/rest/items/ShellyLight_Betrieb" # for openhab
-#shelly_ip_address = "172.17.1.112"
-#url_shelly = f"http://{shelly_ip_address}/relay/0?turn="
-
-
-# def switch_light(predicted_label, shelly_state):
-#     if predicted_label == "L" and shelly_state == "off":
-#         # Toggle the light
-#         new_state = "off" if shelly_state == "on" else "on"
-#         control_shelly_light(state=new_state)
-#         shelly_state = new_state
-#         logger.info(f"Light toggled to: {shelly_state}")
-#     elif predicted_label == "Sch" and shelly_state != "off":
-#         control_shelly_light(state="off")
-#         shelly_state = "off"
-#         logger.info(f"Light turned OFF")
-#     return shelly_state
-
-# def control_shelly_light(state="on", auth_token="oh.ToggleLight.i994VVCmkKJgzwUanlkAFP1Pi86QpajtliS9OYdETG1vBh1c58DQTnZa0mjXp95MS8KBpYn7Fu5GtYRgbiaQ", url=url_shelly):
-#     # OpenHAB expects the state in the request body, not in the URL
-#     headers = {'Content-Type': 'text/plain'}
-#     # Convert on/off to ON/OFF for OpenHAB
-#     state_value = state.upper()
-#     try:
-#         response = requests.post(url, data=state_value, headers=headers, timeout=5)
-#         if response.status_code == 200:
-#             logger.info(f"Light successfully set to {state}")
-#             logger.debug(f"Status Code: {response.status_code}")
-#             logger.debug(f"Response: {response.text}")
-#         else:
-#             logger.error(f"Failed to control light")
-#             logger.error(f"Status Code: {response.status_code}")
-#             logger.error(f"Response: {response.text}")
-            
-#         return response
-        
-#     except requests.exceptions.RequestException as e:
-#         logger.error(f"Error occurred: {e}")
-#         return None
 
 def get_picture_from_url(url, timeout=5, downscale_res=(640, 480)):
     try:
