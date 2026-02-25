@@ -15,12 +15,12 @@ from queue import Queue
 from logger_config import setup_logger
 
 logger = setup_logger("AI")
-
 logger.info("Starting smarthomevision.py...")
+
+
 # Definition
 res_x = 1280
 res_y = 720
-#labels = ["paper", "rock", "scissors"]
 labels = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "Sch", "T", "U", "V", "W", "X", "Y", "Z"]
 training_folder = 'training_images_rps'
 minconfidence = 0.8
@@ -94,25 +94,23 @@ def process_image_by_mediapipe(image, hands):
         return None
 
 def get_measurements_of_fingertips(landmarks_array):
-    """Calculate distances between fingertips and wrist"""
     landmarks = landmarks_array.reshape(-1, 3)
     wrist = landmarks[0]
-    # fingertip_indices = [4, 8]  # Thumb, Index
     distance = np.linalg.norm(landmarks[4] - landmarks[8])
     angle = np.degrees(np.arctan2(landmarks[8][1] - landmarks[0][1], landmarks[8][0] - landmarks[0][0]))
     return distance, angle
 
 
-#prepare hands
+
 list_hand_landmarks = []
 mp_drawing_styles = mp.solutions.drawing_styles
 mp_drawing = mp.solutions.drawing_utils
 mp_hands = mp.solutions.hands
 hands = mp_hands.Hands(
-        static_image_mode=False,  # Better for video
-        max_num_hands=1,  # Only detect 1 hand (faster)
-        min_detection_confidence=0.5,  # Lower threshold for speed
-        min_tracking_confidence=0.99)  # Lower threshold for speed
+        static_image_mode=False,
+        max_num_hands=1, 
+        min_detection_confidence=0.5,  
+        min_tracking_confidence=0.99)  
 
 model_path = os.path.join(os.path.dirname(__file__), 'AI/model_sign.keras')
 model = tf.keras.models.load_model(model_path)
@@ -120,12 +118,12 @@ model = tf.keras.models.load_model(model_path)
 
 logger.info("Model loaded. Starting video processing...")
 while True:
-    frame = get_picture_from_url(url_cam)  # Returns RGB image
+    frame = get_picture_from_url(url_cam)
     if frame is None:
         logger.warning("Retrying connection to camera...")
         time.sleep(2)
         continue
-    image_rgb = cv2.flip(frame, 1)  # Flip horizontally, keep RGB
+    image_rgb = cv2.flip(frame, 1)
     
     image_rgb_processing = image_rgb.copy()
 
