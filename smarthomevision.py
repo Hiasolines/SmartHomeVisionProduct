@@ -23,8 +23,11 @@ res_x = 1280
 res_y = 720
 labels = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "Sch", "T", "U", "V", "W", "X", "Y", "Z"]
 training_folder = 'training_images_rps'
-minconfidence = 0.8
+minconfidence = 0.95
 shelly_state = "OFF"
+
+model_path = os.path.join(os.path.dirname(__file__), 'AI/final_gesture_DNN_model.keras')
+model = tf.keras.models.load_model(model_path)
 
 queue = Queue()
 
@@ -112,12 +115,12 @@ hands = mp_hands.Hands(
         min_detection_confidence=0.5,  
         min_tracking_confidence=0.99)  
 
-model_path = os.path.join(os.path.dirname(__file__), 'AI/model_sign.keras')
-model = tf.keras.models.load_model(model_path)
 
 
-logger.info("Model loaded. Starting video processing...")
+logger.info("Model loaded. Starting video processing...") 
 while True:
+    start_time = time.time()
+    
     frame = get_picture_from_url(url_cam)
     if frame is None:
         logger.warning("Retrying connection to camera...")
@@ -144,9 +147,11 @@ while True:
         
         try:
             response = requests.post(url_app, json={"label": predicted_label, "distance": distance, "angle": angle}, timeout=2)
+            end_time = time.time()
+            processing_time = (end_time - start_time) * 1000  # Convert to milliseconds
+            
             if response.status_code == 200:
-                #logger.info(f"Label '{predicted_label}' sent to app.py")
-                print()
+                logger.info(f"Processing time: {processing_time:.2f}ms (picture → label sent)")
             else:
                 logger.error(f"Failed to send label to app.py: {response.status_code}")
         except requests.exceptions.RequestException as e:

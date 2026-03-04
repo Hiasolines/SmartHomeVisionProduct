@@ -47,11 +47,10 @@ if os.path.exists(DEVICE_FILE):
         device_gestures = data.get("device_gestures", {})
 
 def save_devices():
-    """Speichert nur Name, IP und Gesten ohne unnötige Felder"""
     with open(DEVICE_FILE, "w") as f:
         json.dump({
             "devices": devices,
-            "ip_devices": {d: {"ip": ip_devices[d]["ip"]} for d in ip_devices},
+            "ip_devices": {name: {"ip": info.get("ip","")} for name, info in ip_devices.items()},
             "device_gestures": device_gestures
         }, f, indent=4)
 
@@ -93,7 +92,7 @@ def control_shelly(device, state="on"):
     try:
         response = requests.post(url, timeout=5)
         if response.status_code == 200:
-            logger.info(f"{device} ({ip}) → {state}")
+            logger.info(f"{device} ({ip}) -> {state}")
         else:
             logger.warning(f"{device} ({ip}) Antwort: {response.status_code}")
         return response
@@ -111,7 +110,7 @@ def switch_lights(predicted_label, distance, angle):
         logger.info("KI läuft nicht, nichts zu tun.")
         return
 
-    if fineTuning and time.time() - tuneTime > 10:
+    if fineTuning and time.time() - tuneTime > 3:
         fineTuning = False
 
     if predicted_label == "Sch":
@@ -151,7 +150,7 @@ def switch_lights(predicted_label, distance, angle):
 
 def tuneLight(distance, angle):
     # --- Konfiguration ---
-    BRIDGE_IP = "10.100.91.2"
+    BRIDGE_IP = "10.100.91.5"
     API_KEY = "YhRe-LTVSjG1AgXWUKV5dqkXijUWzac0CxN2uhb3"
     LIGHT_ID = 1  # Lampe ID, ggf. anpassen
 
@@ -175,7 +174,7 @@ def tuneLight(distance, angle):
     logger.info(f"Feinabstimmung Antwort: {r.status_code}, {r.text}")
 
 def get_hue_lights():
-    BRIDGE_IP = "10.100.91.2"
+    BRIDGE_IP = "10.100.91.5"
     API_KEY = "YhRe-LTVSjG1AgXWUKV5dqkXijUWzac0CxN2uhb3"
     LIGHT_ID = 1  # Lampe ID, ggf. anpassen
     url = f"http://{BRIDGE_IP}/api/{API_KEY}/lights"
