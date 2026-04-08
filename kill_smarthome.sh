@@ -2,7 +2,8 @@
 
 # Kill all smart home processes
 
-LOG_DIR="/home/smarthomevision/code/logs"
+PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+LOG_DIR="$PROJECT_DIR/logs"
 mkdir -p "$LOG_DIR"
 KILL_LOG="$LOG_DIR/kill.log"
 
@@ -14,17 +15,17 @@ fuser -k 5001/tcp 2>/dev/null || true
 
 # Kill app.py process
 echo "[$(date)] Killing app.py..." >> "$KILL_LOG"
-pkill -f "python ./app.py" || true
-pkill -f "python.*app.py" || true
+pkill -f "$PROJECT_DIR/.*/app.py" || true
+pkill -f "$PROJECT_DIR/app.py" || true
 
 # Kill smarthomevision.py process
 echo "[$(date)] Killing smarthomevision.py..." >> "$KILL_LOG"
-pkill -f "python ./smarthomevision.py" || true
-pkill -f "python.*smarthomevision.py" || true
+pkill -f "$PROJECT_DIR/.*/smarthomevision.py" || true
+pkill -f "$PROJECT_DIR/smarthomevision.py" || true
 
 # Kill any other Python processes from the smarthomevision directory
-echo "[$(date)] Killing any remaining Python processes from /home/smarthomevision/code..." >> "$KILL_LOG"
-pkill -f "/home/smarthomevision/code" || true
+echo "[$(date)] Killing any remaining Python processes from $PROJECT_DIR..." >> "$KILL_LOG"
+pkill -f "$PROJECT_DIR" || true
 
 # Verify processes are gone
 sleep 1

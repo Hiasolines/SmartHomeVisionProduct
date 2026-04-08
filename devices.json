@@ -1,24 +1,24 @@
 {
     "devices": [
-        "Shelly1",
-        "Shelly2"
+        "shelly two",
+        "shelly one"
     ],
     "ip_devices": {
-        "Shelly1": {
-            "ip": "172.17.1.112"
+        "shelly two": {
+            "ip": "10.253.164.202"
         },
-        "Shelly2": {
-            "ip": "10.100.91.202"
+        "shelly one": {
+            "ip": "10.253.164.201"
         }
     },
     "device_gestures": {
-        "Shelly1": {
+        "shelly two": {
             "on": "L",
             "off": "S"
         },
-        "Shelly2": {
-            "on": "A",
-            "off": "T"
+        "shelly one": {
+            "on": "L",
+            "off": "S"
         }
     }
 }

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Set up logging for the launch script only
-LOG_DIR="/home/smarthomevision/code/logs"
+LOG_DIR="/home/smarthomevision/SmartHomeVisionProduct/logs"
 mkdir -p "$LOG_DIR"
 BOOT_LOG="$LOG_DIR/boot.log"
 
@@ -13,10 +13,10 @@ fuser -k 5001/tcp 2>/dev/null || true
 sleep 2
 
 # Navigate to your project directory
-cd /home/smarthomevision/code
+cd /home/smarthomevision/SmartHomeVisionProduct
 
 # Activate the virtual environment
-source /home/smarthomevision/code/venv/bin/activate
+source /home/smarthomevision/SmartHomeVisionProduct/.venv/bin/activate
 
 # Run the python scripts
 # The '&' at the end runs the process in the background so the script continues

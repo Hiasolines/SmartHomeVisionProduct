@@ -46,7 +46,7 @@ def get_local_ip():
 openhab_ip = get_local_ip()
 
 url_app = f"http://localhost:5001/ki_input"
-url_cam = "http://admin:admin@172.17.1.111/image/jpeg.cgi" 
+url_cam = "http://admin:admin@10.253.164.222/image/jpeg.cgi" 
 
 def get_picture_from_url(url, timeout=5, downscale_res=(640, 480)):
     try:
